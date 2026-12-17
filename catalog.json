@@ -1,0 +1,17 @@
+[
+  {
+    "id": "sample-orders",
+    "repository": "BrettOJ/application-modernization",
+    "directory": "examples/service"
+  },
+  {
+    "id": "vendor-portal",
+    "repository": "BrettOJ/application-modernization",
+    "directory": "examples/vendor"
+  },
+  {
+    "id": "legacy-erp",
+    "repository": "BrettOJ/application-modernization",
+    "directory": "examples/installer"
+  }
+]
